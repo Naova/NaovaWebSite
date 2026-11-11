@@ -91,7 +91,7 @@ export const SPONSORS = [
         link: "https://www.genium360.ca/fr-ca/",
         title: "sponsors.sp13",
         defaultMessageTitle: "Genium360",
-        type: SPONSOR_OR,
+        type: SPONSOR_ARGENT,
         colNum: "12",
         frontPageWidth: "20%"
     },

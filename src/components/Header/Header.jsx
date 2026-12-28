@@ -17,8 +17,7 @@ class Header extends Component {
         const diamondSponsors = SPONSORS.filter((sponsor) => sponsor.type === SPONSOR_DIAMANT)
         const platinumSponsors = SPONSORS.filter((sponsor) => sponsor.type === SPONSOR_PLATINE)
         const goldSponsors = SPONSORS.filter((sponsor) => sponsor.type === SPONSOR_OR)
-        const bronzeSponsors = SPONSORS.filter((sponsor) => sponsor.type === SPONSOR_BRONZE)
-        const allSponsors = [...diamondSponsors, ...platinumSponsors, ...goldSponsors, ...bronzeSponsors]
+        const allSponsors = [...diamondSponsors, ...platinumSponsors, ...goldSponsors]
         return (
             <div id="tf-home">
                 <div className="overlay"> 
